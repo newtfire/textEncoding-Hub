@@ -41,22 +41,23 @@
                 <xsl:for-each select="descendant::div">
                     <g class="event">
                         <xsl:comment><xsl:value-of select="@xml:id"/></xsl:comment>
-                    <xsl:variable name="xPos" select="position() * $x-spacer"/> 
-                    <text x="{$xPos}" y="0" style="font: italic 40px serif;"><xsl:value-of select="@xml:id ! substring-after(., '-')"/></text>
+                        <xsl:comment>What is position? <xsl:value-of select="position()"/></xsl:comment>
+             <xsl:variable name="xPos" select="position() * $x-spacer"/> 
+                        <text x="{$xPos}" y="0" style="font: italic 40px serif;"><xsl:value-of select="@xml:id ! substring-after(., '-')"/></text>
                     
                     
                     <xsl:variable name="settingLocations" as="xs:string+" select="descendant::stage[@type ='location']/@where ! normalize-space() => distinct-values()"/>
                     <!-- What will you plot ? Let's play with the stage elements, which show a change of setting. What are the changes in setting?-->
                    
                     <!-- Set up SVG element(s) to work with... I'm going to plot the distinct locations in each div, each in a circle. -->
-                    <xsl:for-each select="$settingLocations">
+                  <xsl:for-each select="$settingLocations">
                       <g class="locations">  
                           <xsl:comment><xsl:value-of select="current()"/></xsl:comment>
                         <!-- Let's plot a small circle for each location 
                             and superimpose the location name on the circle.  -->
-                        <xsl:variable name="yPos" select="position() * $y-spacer"/>
+                       <xsl:variable name="yPos" select="position() * $y-spacer"/>
                         
-                            <circle r="20" cx="{$xPos}" cy="{$yPos}" fill="thistle" />
+                            <circle r="20" cx="{$xPos + 100}" cy="{$yPos}" fill="thistle" />
                         <text x="{$xPos}" y="{$yPos}"><xsl:value-of select="current()"/></text>
                       </g>
                         
