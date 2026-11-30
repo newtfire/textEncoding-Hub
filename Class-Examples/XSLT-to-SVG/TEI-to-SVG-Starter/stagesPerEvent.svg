@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="100%">
+   <desc>SVG created from That's How Love Starts, Ya Know!</desc>
+   <g transform="translate(20 500)">
+      <g class="event"><!--s1e1-event1-->
+         <text x="200" y="0" style="font: italic 40px serif;">event1</text>
+         <g class="locations"><!--outsideSchool-->
+            <circle r="20" cx="200" cy="-50" fill="thistle"/>
+            <text x="200" y="-50">outsideSchool</text>
+         </g>
+         <g class="locations"><!--classroom-->
+            <circle r="20" cx="200" cy="-100" fill="thistle"/>
+            <text x="200" y="-100">classroom</text>
+         </g>
+      </g>
+      <g class="event"><!--s1e1-event2-->
+         <text x="400" y="0" style="font: italic 40px serif;">event2</text>
+         <g class="locations"><!--hallway-->
+            <circle r="20" cx="400" cy="-50" fill="thistle"/>
+            <text x="400" y="-50">hallway</text>
+         </g>
+         <g class="locations"><!--classroom-->
+            <circle r="20" cx="400" cy="-100" fill="thistle"/>
+            <text x="400" y="-100">classroom</text>
+         </g>
+      </g>
+      <g class="event"><!--s1e1-event3-->
+         <text x="600" y="0" style="font: italic 40px serif;">event3</text>
+         <g class="locations"><!--hospital-->
+            <circle r="20" cx="600" cy="-50" fill="thistle"/>
+            <text x="600" y="-50">hospital</text>
+         </g>
+         <g class="locations"><!--tunnel-->
+            <circle r="20" cx="600" cy="-100" fill="thistle"/>
+            <text x="600" y="-100">tunnel</text>
+         </g>
+         <g class="locations"><!--flashback-->
+            <circle r="20" cx="600" cy="-150" fill="thistle"/>
+            <text x="600" y="-150">flashback</text>
+         </g>
+      </g>
+      <g class="event"><!--s1e1-event4-->
+         <text x="800" y="0" style="font: italic 40px serif;">event4</text>
+         <g class="locations"><!--tunnel-->
+            <circle r="20" cx="800" cy="-50" fill="thistle"/>
+            <text x="800" y="-50">tunnel</text>
+         </g>
+         <g class="locations"><!--hospital-->
+            <circle r="20" cx="800" cy="-100" fill="thistle"/>
+            <text x="800" y="-100">hospital</text>
+         </g>
+         <g class="locations"><!--spaceship-->
+            <circle r="20" cx="800" cy="-150" fill="thistle"/>
+            <text x="800" y="-150">spaceship</text>
+         </g>
+      </g>
+      <g class="event"><!--s1e1-event5-->
+         <text x="1000" y="0" style="font: italic 40px serif;">event5</text>
+         <g class="locations"><!--road-->
+            <circle r="20" cx="1000" cy="-50" fill="thistle"/>
+            <text x="1000" y="-50">road</text>
+         </g>
+      </g>
+   </g>
+</svg>
