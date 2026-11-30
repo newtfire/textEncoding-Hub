@@ -29,7 +29,7 @@
     
     
     <xsl:template match="/">
-        <svg width="100%">
+        <svg width="100%"><!-- Find out largest X and Y values and set a viewBox instead of width attribute. -->
             <desc>SVG created from <xsl:apply-templates select="//title"/></desc>
             
             <!-- I'm applying transform="translate()" to anticipate that I need a plot with y values in the 500s.
