@@ -1,0 +1,77 @@
+.backgroundImage {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url("images/background_SL1.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    padding: 30px;
+    min-height: 400px;
+
+    color: white;
+    text-align: center;
+}
+
+.navbar {
+    background-color: black;
+    display: flex;
+    align-items: center;
+    position: relative;
+    padding: 16px 20px;
+}
+
+.navbar img {
+    display: block;
+}
+
+.menu {
+    display: flex;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 16px 20px;
+    font-size: 20px;
+}
+
+.menu a:hover {
+    background-color: #555;
+}
+body {
+    margin: 0;
+    background-color:#FFF8E7;
+}
+.large-text-title {
+    font-size: 100px;
+}
+.small-text-title{
+    font-size: 50px;
+}
+.center{
+    text-align: center;
+}
+.indent-center {
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.large-text-body {
+    font-family:  Impact, /*"Arial Black",*/ sans-serif;
+    font-size: 40px;
+}
+.middle-text-body{
+    font-size: 30px;
+}
+.small-text-body {
+    font-size: 20px;
+}

@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="projectSchema.rnc" type="application/relax-ng-compact-syntax"?>
+<chapter num="21">
+    <title>Solo Leveling</title>
+    <author>Chugong</author>
+    <illustrator>Jang Sung-Rak</illustrator>
+    <body>
+
+        <page pageNum="1">
+            <bubble type="speech" spNum="1" who="Yoo Jin-Ho">
+                <unique ans="y" uniNum="1"/> T... THE ENTRANCE!! </bubble>
+            <caption type="thought" who="Sung Jin-Woo" thtNum="1"> THOSE BASTARDS </caption>
+            <bubble type="thought" thtNum="2" who="Sung Jin-Woo">
+                <unique ans="y" uniNum="2"/> ARE THE &lt;LIZARDS&gt;! </bubble>
+        </page>
+
+        <pageBrk/>
+
+        <page pageNum="2">
+            <bubble type="speech" spNum="2" who="Sung Jin-Woo">
+                <unique ans="n"/> LIZARDS? </bubble>
+            <bubble type="speech" spNum="3" who="Old Man">
+                <unique ans="y" uniNum="3"/> SOMETIMES, THERE ARE LIZARD-LIKE BASTARDS. </bubble>
+            <bubble type="speech" spNum="4" who="Old Man">
+                <unique ans="n"/> AS IT'S A PRETTY DANGEROUS JOB, ACCIDENTS INSIDE THE DUNGEON ARE
+                COMMON. </bubble>
+            <bubble type="speech" spNum="5" who="Old Man">
+                <unique ans="n"/> AND EVEN IF A CRIME OCCURED, IT'S HARD TO PROVE, SO THEY ARE
+                COMMON PLACE AS WELL </bubble>
+            <bubble type="speech" spNum="6" who="Old Man">
+                <unique ans="n"/> THERE IS NO SUCH THING AS A CCTV THAT CAN BE VIEWED FROM OUTSIDE,
+                SO WHO WOULD STOP THE HUNTERS? NOBODY CAN STOP THEM </bubble>
+        </page>
+
+        <pageBrk/>
+
+        <page pageNum="3">
+            <bubble type="speech" spNum="7" who="Old Man">
+                <unique ans="n"/> THE WEAKER YOU ARE, THE FASTER YOU GET THROWN AWAY, BUT IF YOU"RE
+                STRONG, PEOPLE WILL SEEK THAT STRENGTH. </bubble>
+            <bubble type="speech" spNum="8" who="Old Man">
+                <unique ans="n"/> IF THEY SAY YOU'RE USELESS OR YOU GET IN THE WAY ... </bubble>
+            <bubble type="speech" spNum="9" who="Old Man">
+                <unique ans="n"/> LIKE A LIZARD LEAVING ITS TAIL, YOU GET CUT AWAY. </bubble>
+            <caption type="narration" who="Old Man"> THAT'S WHY I'M TELLING YOU TO BE CAREFUL. </caption>
+            <caption type="narration" spNum="10" who="Old Man"> &quot;WORLD'S WEAKEST
+                HUNTER&quot;</caption>
+        </page>
+
+        <pageBrk/>
+
+        <page pageNum="4">
+            <bubble type="speech" spNum="11" who="Yoo Jin-Ho">
+                <unique ans="n"/> WHAT DO WE DO?! </bubble>
+            <bubble type="speech" spNum="12" who="Yoo Jin-Ho">
+                <unique ans="n"/> THE ENTRANCE...! </bubble>
+            <bubble type="speech" spNum="13" who="Yoo Jin-Ho">
+                <unique ans="n"/> THESE SONS OF BITCHES TRIED TO KILL US!! </bubble>
+            <bubble type="speech" spNum="14" who="Yoo Jin-Ho">
+                <unique ans="n"/> THEY'RE TRYING TO KILL US BOTH JUST BECUASE OF SOME MANA CRYSTALS! </bubble>
+            <bubble type="thought" thtNum="3" who="Sung Jin-Woo">
+                <unique ans="n"/> I COULDN'T STOP THEM ANYWAY. </bubble>
+            <bubble type="thought" thtNum="4" who="Sung Jin-Woo">
+                <unique ans="n"/> IF WE TRIED SOMETHING, THEY WERE READY TO STRIKE US DOWN! </bubble>
+            <bubble type="speech" spNum="15" who="Yoo Jin-Ho">
+                <unique ans="n"/> I... I THINK IT'S BETTER TO LEAVE TOGETHER... </bubble>
+            <bubble type="speech" spNum="16" who="Hwang Dong-Suk">
+                <unique ans="y" uniNum="4"/> IT'S GREAT THAT EVERYONE WAS TAKEN CARE OF CLEANLY.
+                THANK YOU. </bubble>
+            <bubble type="speech" spNum="17" who="Hwang Dong-Suk">
+                <unique ans="n"/> BUT IT WOULD BE GOOD IF YOU DIDN'T PAY ATTENTION TO SMALL THINGS
+                THAT MUCH. </bubble>
+            <bubble type="speech" spNum="18" who="Sung Jin-Woo">
+                <unique ans="n"/> HUH? </bubble>
+            <bubble type="thought" thtNum="5" who="Sung Jin-Woo">
+                <unique ans="n"/> SO THAT'S WHAT HE MEANT. </bubble>
+            <bubble type="thought" thtNum="6" who="Sung Jin-Woo">
+                <unique ans="n"/> DID HE SAY HE WAS JO GYU-HWAN? </bubble>
+            <bubble type="thought" thtNum="7" who="Sung Jin-Woo">
+                <unique ans="n"/> THE C-RANK MAGICIAN WITH THE LIGHT. </bubble>
+            <bubble type="thought" thtNum="8" who="Sung Jin-Woo">
+                <unique ans="n"/> HE BLOCKED IT OFF PRETTY WELL. </bubble>
+            <bubble type="thought" thtNum="9" who="Sung Jin-Woo">
+                <unique ans="n"/> GETTING OUT ISN'T THAT BIG OF A PROBLEM, BUT... </bubble>
+            <bubble type="thought" thtNum="10" who="Sung Jin-Woo">
+                <unique ans="n"/> THAT THING WOKE DUE TO THE BLAST... </bubble>
+            <bubble type="thought" thtNum="11" who="Sung Jin-Woo">
+                <unique ans="n"/> THAT'S A PROBLEM. </bubble>
+        </page>
+
+        <pageBrk/>
+
+        <page pageNum="5">
+            <caption type="thought" thtNum="12" who="Sung Jin-WOO">A C-RANK DUNGEON BOSS!</caption>
+            <bubble type="speech" spNum="19" who="Hwang Dong-Suk">
+                <unique ans="n"/> SINCE WE MEMORISED THE WAY, GETTING OUT IS A PIECE OF CAKE. </bubble>
+            <bubble type="speech" spNum="20" who="Hwang Dong-Suk">
+                <unique ans="n"/> LET'S GO BACK AFTER A REST. </bubble>
+            <bubble type="speech" spNum="21" who="Lee Jae-Hak">
+                <unique ans="y" uniNum="5"/> HWANG, IS THERRE A NEED TO DO IT THIS WAY? IF WE JUST
+                KILLED THEM BACK THERE... </bubble>
+            <bubble type="speech" spNum="22" who="Hwang Dong-Suk">
+                <unique ans="n"/> IDIOT, IF WE FOUGHT THERE AND THE SPIDER WOKE UP, HOW WOULD WE
+                MINE AND MOVE THE MANA CRYSTALS? </bubble>
+            <bubble type="speech" spNum="23" who="Hwang Dong-Suk">
+                <unique ans="n"/> WITH THE WORLD'S WEAKEST E-RANK HUNTER, AND A D-RANK HUNTER WITH
+                ABSOLUTELY NO RAID EXPERIENCE IT'S IMPOSSIBLE FOR THEM TO BEAT THE DUNGEON BOSS, NO
+                MATTER HOW HARD THEY TRY. </bubble>
+            <bubble type="speech" spNum="24" who="Hwang Dong-Suk">
+                <unique ans="n"/> AFTER THE SPIDER BOSS EATS THEM AND GOES BACK TO SLEEP, WE CAN
+                TAKE ADVANTAGE OF THAT AND MINE THE MANA CRYSTALS. </bubble>
+            <bubble type="speech" spNum="25" who="others">
+                <unique ans="n"/> IF THAT DOESN'T WORK, WE'LL HAVE TO KILL THE BOSS... </bubble>
+            <bubble type="speech" spNum="26" who="others">
+                <unique ans="n"/> BUT DID YOU SEE YOO JIN-HO'S EQUIPMENT? </bubble>
+            <bubble type="speech" spNum="27" who="others">
+                <unique ans="n"/> IT LOOKED LIKE THE SWORD AND SHIELD ALONE WOULD GO FOR MILLIONS OF
+                WON. </bubble>
+            <bubble type="speech" spNum="28" who="others">
+                <unique ans="n"/> IF WE CAN'T BRING ALL THE MANA CRYSTALS BACK, WE CAN AT LEAST TAKE
+                HIS STUFF. </bubble>
+            <bubble type="speech" spNum="29" who="Hwang Dong-Suk">
+                <unique ans="n"/> LET'S FIND OUT WHICH RICH HOUSEHOLD HE'S FROM </bubble>
+            <bubble type="speech" spNum="30" who="Hwang Dong-Suk">
+                <unique ans="n"/> WE SHOULD AT LEAST TAKE CARE OF HIS FUNERAL </bubble>
+            <bubble type="speech" spNum="31" who="Jo Gyu-Hwan">
+                <unique ans="y" uniNum="6"/> SINCE THE WALL CAUSED QUITE A STIR, </bubble>
+            <bubble type="speech" spNum="32" who="Jo Gyu-Hwan">
+                <unique ans="n"/> SHOULDN'T THE BOSS BE QUITE ANGRY RIGHT NOW? </bubble>
+            <bubble type="speech" spNum="33" who="Hwang Dong-Suk">
+                <unique ans="n"/> GYU-HWAN, </bubble>
+            <bubble type="speech" spNum="34" who="Hwang Dong-Suk">
+                <unique ans="n"/> DO YOU HAVE THE CONFIDENCE TO BEAT THAT MONSTER ON YOUR OWN? </bubble>
+            <bubble type="speech" spNum="35" who="Jo Gyu-Hwan">
+                <unique ans="n"/> IMPOSSIBLE </bubble>
+            <bubble type="speech" spNum="36" who="Hwang Dong-Suk">
+                <unique ans="n"/> I DON'T HAVE MUCH CONFIDENCE EITHER. </bubble>
+            <bubble type="speech" spNum="37" who="Hwang Dong-Suk">
+                <unique ans="n"/> A BOSS IS A BOSS. </bubble>
+        </page>
+
+        <pageBrk/>
+
+        <page pageNum="6">
+            <bubble type="speech" spNum="38" who="Hwang Dong-Suk">
+                <unique ans="n"/> NO MATTER HOW HART THEY TRY, TOW LOW-RANK HUNTERS CANNOT MAKE IT
+                OUT ALIVE. </bubble>
+            <bubble type="speech" spNum="39" who="Yoo Jin-Ho">
+                <unique ans="n"/> G-GET BEHIND ME. </bubble>
+            <bubble type="speech" spNum="40" who="Yoo Jin-Ho">
+                <unique ans="n"/> I-I'LL THINK OF SOMETHING... </bubble>
+            <bubble type="thought" thtNum="13" who="Sung Jin-Woo">
+                <unique ans="n"/>MANY EYES. </bubble>
+            <bubble type="thought" thtNum="14" who="Sung Jin-Woo">
+                <unique ans="n"/> HIDEOUS MOUTH. </bubble>
+            <bubble type="thought" thtNum="15" who="Sung Jin-Woo">
+                <unique ans="n"/> ENORMOUS SIZE. </bubble>
+            <bubble type="thought" thtNum="16" who="Sung Jin-Woo">
+                <unique ans="n"/> LONG LEGS. </bubble>
+        </page>
+
+        <pageBrk/>
+
+        <page pageNum="7">
+            <bubble type="thought" thtNum="17" who="Sung Jin-Woo">
+                <unique ans="n"/> IT'S STRENGTH IS ON ANOTHER LEVEL.. </bubble>
+            <caption type="thought" thtNum="18" who="Sung Jin-Woo">ANOTHER...</caption>
+            <caption type="thought" thtNum="19" who="Sung Jin-Woo">LEVEL?</caption>
+            <caption type="thought" thtNum="20" who="Sung Jin-Woo">WHAT IDIOTIC
+                NONSENSE...</caption>
+            <bubble type="speech" spNum="41" who="Sung Jin-Woo">
+                <unique ans="n"/> JIN-HO, STAY THERE. </bubble>
+            <bubble type="speech" spNum="42" who="Sung Jin-Woo">
+                <unique ans="n"/> THAT'S MINE. </bubble>
+            <bubble type="speech" spNum="43" who="Yoo Jin-Ho">
+                <unique ans="n"/> W-WAIT HYUNG! </bubble>
+            <bubble type="speech" spNum="44" who="Yoo Jin-Ho">
+                <unique ans="n"/> W-WHAT ARE YOU TRYING TO DO? </bubble>
+            <bubble type="speech" spNum="45" who="Sung Jin-Woo">
+                <unique ans="n"/> KILL IT. </bubble>
+            <bubble type="speech" spNum="46" who="Yoo Jin-Ho">
+                <unique ans="n"/> YOU'RE GOING TO KILL THAT THING? </bubble>
+            <bubble type="thought" thtNum="21" who="Yoo Jin-Ho">
+                <unique ans="n"/> HE'S CRAZY!!! </bubble>
+        </page>
+
+        <pageBrk/>
+
+        <page pageNum="8">
+            <bubble type="speech" spNum="47" who="Yoo Jin-Ho">
+                <unique ans="n"/> IF YOU PLAN TO BEAT A C-RANK BOSS ON YOUR OWN IT'S IMPOSSIBLE
+                UNLESS YOU'RE IN THE ELITE OF B OR C-RANK! </bubble>
+            <bubble type="speech" spNum="48" who="Yoo Jin-Ho">
+                <unique ans="n"/> THEN HOW ARE YOU GOING TO...! </bubble>
+            <bubble type="speech" spNum="49" who="Yoo Jin-Ho">
+                <unique ans="n"/> JUST THINK OF A WAY TO ESCAPE INSTEAD! </bubble>
+            <bubble type="thought" thtNum="22" who="Sung Jin-Woo">
+                <unique ans="n"/> HE'S RIGHT. </bubble>
+            <bubble type="thought" thtNum="23" who="Sung Jin-Woo">
+                <unique ans="n"/> EVEN AFTER REAWKENING I'M STILL WEAK. </bubble>
+            <caption type="thought" thtNum="24" who="Sung Jin-Woo">THOUGH I WONDER WHY</caption>
+            <bubble type="thought" thtNum="25" who="Sung Jin-Woo">
+                <unique ans="n"/> I DON'T FEEL PRESSURE THAT'S ENOUGH TO BRING ME TO MY KNEES.
+            </bubble>
+        </page>
+
+        <pageBrk/>
+
+        <page pageNum="9">
+            <bubble type="thought" thtNum="26" who="Sung Jin-Woo">
+                <unique ans="n"/> THE BLUE POISON FANGS RASAKA I MET IN THE INSTANT DUNGEON. </bubble>
+            <bubble type="thought" thtNum="27" who="Sung Jin-Woo">
+                <unique ans="n"/> IT WAS STRONG FOR A BOSS ON THE LEVEL OF AN E-RANK. </bubble>
+            <bubble type="thought" thtNum="28" who="Sung Jin-Woo">
+                <unique ans="n"/> POSSIBLY HIGHER THAN D-RANK. </bubble>
+            <bubble type="thought" thtNum="29" who="Sung Jin-Woo">
+                <unique ans="n"/> THE GOLEM BOSS WAS A D-RANK OR LOWER. </bubble>
+            <bubble type="thought" thtNum="30" who="Sung Jin-Woo">
+                <unique ans="n"/> IN COMPARISON TO THEM, THIS IS UNBELIEVABLY STRONG. </bubble>
+            <bubble type="thought" thtNum="31" who="Sung Jin-Woo">
+                <unique ans="n"/> IT PROBABLY MEANS THAT I BECAME STONG ENOUGH TO NOT BECOME
+                INTIMIDATED IN THE FACE OF A C-RANK BOSS. </bubble>
+        </page>
+
+        <pageBrk/>
+
+        <page pageNum="10">
+            <bubble type="thought" thtNum="32" who="Sung Jin-Woo">
+                <unique ans="n"/> MY CURRENT LEVEL IS 18 </bubble>
+            <bubble type="thought" thtNum="33" who="Sung Jin-Woo">
+                <unique ans="n"/> A C-RANK BOSS, </bubble>
+            <bubble type="thought" thtNum="34" who="Sung Jin-Woo">
+                <unique ans="n"/> IS DOABLE! </bubble>
+            <bubble type="speech" spNum="50" who="Yoo Jin-Ho">
+                <unique ans="n"/> HYEUNG! </bubble>
+        </page>
+
+        <pageBrk/>
+
+        <page pageNum="11">
+            <bubble type="thought" thtNum="35" who="Sung Jin-Woo">
+                <unique ans="n"/> MY ATTACK WORKED?! </bubble>
+            <bubble type="thought" thtNum="36" who="Sung Jin-Woo">
+                <unique ans="n"/> RASAKA'S FANG, IT'S A PRETTY FOOD WEAPON ISN'T IT? </bubble>
+            <caption type="narration">THE REASON A HUNTER IS CALLED A HUNTER...</caption>
+        </page>
+
+        <pageBrk/>
+
+        <page pageNum="12">
+            <bubble type="thought" thtNum="37" who="Sung Jin-Woo">
+                <unique ans="n"/> THE REAL HUNT BEGINS NOW. </bubble>
+        </page>
+
+        <pageBrk/>
+
+        <page pageNum="13">
+            <caption type="thought" thtNum="38" who="Yoo Jin-Ho">THAT...</caption>
+            <caption type="thought" thtNum="39" who="Yoo Jin-Ho">THAT...</caption>
+        </page>
+
+        <pageBrk/>
+
+        <page pageNum="14">
+            <caption type="thought" thtNum="40" who="Yoo Jin-Ho">THAT'S AN E-RANK HUNTER?!</caption>
+        </page>
+    </body>
+</chapter>
+<!-- 14 pages, 40 thoughts, 50 instances of speech, and 6 unique speakers -->
+<!-- items gained: none
+     stats update: none
+     new skills: none
+     levels gained: none, current level 18-->
